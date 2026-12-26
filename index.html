@@ -129,6 +129,19 @@ footer a{color:#dbe6fb;font-weight:600}
   .stats{gap:10px}
   .stat b{font-size:1.35rem}
 }
+
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 20px}
+.step .num{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;display:grid;place-items:center;font-weight:900;font-size:1.1rem;margin-bottom:13px}
+.step h3{color:var(--navy);margin-bottom:6px}.step p{color:var(--muted);font-size:.94rem}
+.case{font-size:.92rem;color:var(--muted);margin-top:8px}.case b{color:var(--navy)}
+.faq{max-width:800px;margin:auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px 20px;margin-bottom:12px}
+.faq summary{color:var(--navy);font-size:1rem}
+.faq p{color:var(--muted);margin-top:9px;font-size:.95rem}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.why div{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px}
+.why b{color:var(--navy);display:block;margin-bottom:5px}.why span{color:var(--muted);font-size:.93rem}
 </style>
 </head>
 <body>
@@ -142,8 +155,9 @@ footer a{color:#dbe6fb;font-weight:600}
       <a href="#services">Services</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a class="cta" href="#contact">Contact Me</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a class="cta" href="#contact">Hire Me</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
   </div>
@@ -153,20 +167,22 @@ footer a{color:#dbe6fb;font-weight:600}
     <a href="#services">🛠 Services</a>
     <a href="#projects">💼 Projects</a>
     <a href="#skills">⚡ Skills</a>
-    <a href="#education">🎓 Education</a>
-    <a href="#contact">✉️ Contact Me</a>
+    <a href="#process">🔄 Process</a>
+    <a href="#faq">❓ FAQ</a>
+    <a href="#contact">✉️ Hire Me</a>
   </nav>
 </header>
 
 <section class="hero" id="home">
   <div class="wrap hero-grid">
     <div>
-      <span class="badge">● AVAILABLE FOR WEB PROJECTS</span>
+      <span class="badge">● AVAILABLE FOR FREELANCE PROJECTS</span>
       <h1>Hi, I’m <span>Hamid Ullah Khan</span></h1>
       <div class="role" id="role">Web Developer</div>
-      <p>I build practical, professional web systems — including a live school management system used by real teachers, educational platforms and content websites.</p>
+      <p>I help schools and small businesses get a professional website or management system — without complicated software. My school system is live today and used by real teachers.</p>
       <div class="btns">
-        <a class="btn primary" href="#projects">View My Projects →</a>
+        <a class="btn primary" href="#contact">Hire Me →</a>
+        <a class="btn outline" href="#projects">View My Work</a>
         <a class="btn outline" href="Hamid_CV.pdf" download>⬇ Download CV</a>
       </div>
     </div>
@@ -226,7 +242,7 @@ footer a{color:#dbe6fb;font-weight:600}
         <div class="card-body">
           <span class="live">LIVE PROJECT</span>
           <h3>EduManage SMS</h3>
-          <p>School management system for Govt High School Khujari Baber, Bannu. Admin, teacher and student panels with attendance, marks, fees, notices, monthly registers and public result search. Each teacher has a private login for their own class and subject.</p>
+          <p>School management system for Govt High School Khujari Baber, Bannu. Admin, teacher and student panels with attendance, marks, fees, notices, monthly registers and public result search. Each teacher has a private login for their own class and subject.</p><p class="case"><b>Problem:</b> paper records for attendance &amp; marks. <b>Result:</b> teachers update everything from their own login; parents check results online.</p>
           <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Final Year Project</span></div>
           <a class="btn blue" href="http://hamidsms.atwebpages.com/" target="_blank" rel="noopener">Visit Live Website ↗</a>
         </div>
@@ -236,7 +252,7 @@ footer a{color:#dbe6fb;font-weight:600}
         <div class="card-body">
           <span class="live">LIVE PROJECT</span>
           <h3>Turkish Drama World</h3>
-          <p>Urdu content website publishing Turkish drama episode stories with professional episode cards, Urdu Nastaliq articles, sitemap and Google search setup for readers across Pakistan.</p>
+          <p>Urdu content website publishing Turkish drama episode stories with professional episode cards, Urdu Nastaliq articles, sitemap and Google search setup for readers across Pakistan.</p><p class="case"><b>Problem:</b> Urdu readers had no organized episode stories. <b>Result:</b> searchable Urdu articles with Google sitemap setup.</p>
           <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Urdu Content</span><span class="tag">SEO</span></div>
           <a class="btn blue" href="https://turkishdramaworld.rf.gd/" target="_blank" rel="noopener">Visit Live Website ↗</a>
         </div>
@@ -287,10 +303,43 @@ footer a{color:#dbe6fb;font-weight:600}
   </div>
 </section>
 
+
+<section class="block" id="process">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">How I Work</div><h2>Simple process, no confusion</h2><div class="bar"></div></div>
+    <div class="process">
+      <div class="step"><div class="num">1</div><h3>Discuss</h3><p>Message me on WhatsApp or email. Tell me what you need — I will honestly tell you if I am the right person for it.</p></div>
+      <div class="step"><div class="num">2</div><h3>Plan &amp; Price</h3><p>You get a clear plan: what will be built, how long it will take, and the total price — before work starts.</p></div>
+      <div class="step"><div class="num">3</div><h3>Build &amp; Update</h3><p>I build your project and share progress, so you can see it growing and request changes early.</p></div>
+      <div class="step"><div class="num">4</div><h3>Deliver &amp; Support</h3><p>Your site goes live, I explain how to use it, and I stay available for fixes and small updates.</p></div>
+    </div>
+    <div style="height:26px"></div>
+    <div class="why">
+      <div><b>✅ Real live work</b><span>Not just samples — my systems run on live websites you can open and test.</span></div>
+      <div><b>📱 Mobile-first</b><span>Every site is tested on phone screens, where most of your visitors are.</span></div>
+      <div><b>💬 Clear communication</b><span>Urdu and English — simple words, honest timelines, no technical confusion.</span></div>
+      <div><b>💰 Fair, fixed price</b><span>Price agreed before starting. No surprise charges later.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">FAQ</div><h2>Questions clients ask</h2><div class="bar"></div></div>
+    <div class="faq">
+      <details><summary>What kind of projects do you take?</summary><p>School management systems, business and content websites, study/educational portals, and video editing or design work for social media.</p></details>
+      <details><summary>Will my website work on mobile phones?</summary><p>Yes. Every project is fully responsive and checked at real phone widths before delivery.</p></details>
+      <details><summary>Can you make a login system for my school or business?</summary><p>Yes — separate logins for admin, teachers/staff and students/customers, each seeing only their own data, like my live EduManage SMS.</p></details>
+      <details><summary>How do we start?</summary><p>Send a WhatsApp or email message with your idea. I will reply with questions, a plan and a fixed price. Work starts only after you approve.</p></details>
+      <details><summary>Do you provide support after delivery?</summary><p>Yes. I explain how everything works and remain available for fixes, updates and new features.</p></details>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="contact">
   <div class="wrap">
     <div class="contact-box">
-      <h2>Let’s build something together</h2>
+      <h2>Ready to start your project?</h2>
       <p>Need a school system, a professional website or a study platform? Send me a message — I reply personally.</p>
       <div class="btns">
         <a class="btn primary" href="mailto:hamid255990@gmail.com">✉️ hamid255990@gmail.com</a>
