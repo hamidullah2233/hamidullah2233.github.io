@@ -142,6 +142,31 @@ footer a{color:#dbe6fb;font-weight:600}
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
 .why div{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px}
 .why b{color:var(--navy);display:block;margin-bottom:5px}.why span{color:var(--muted);font-size:.93rem}
+
+/* Hover effects (2026-12-26) */
+.logo{transition:.25s}.logo:hover{transform:translateY(-1px)}
+.logo-mark{transition:.3s}.logo:hover .logo-mark{transform:rotate(-6deg) scale(1.08)}
+.btn{transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(0,0,0,.22)}
+.btn:active{transform:translateY(0)}
+.photo-card{transition:.35s}.photo-card:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 32px 60px rgba(0,0,0,.4)}
+.photo-card img{transition:.4s}.photo-card:hover img{transform:scale(1.03)}
+.stat{transition:.3s}.stat:hover{transform:translateY(-6px);border-color:#bcd2ff;box-shadow:0 18px 34px rgba(20,33,61,.14)}
+.stat:hover b{color:var(--blue)}
+.card-top{transition:.35s}.card:hover .card-top{font-size:3.4rem}
+.tag{transition:.2s}.tag:hover{background:var(--blue);color:#fff;transform:translateY(-2px)}
+.service .icon{transition:.3s}.service:hover .icon{transform:scale(1.12) rotate(-5deg);background:#dbeafe}
+.chip{transition:.2s;cursor:default}.chip:hover{background:var(--navy);color:#fff;transform:translateY(-3px);border-color:var(--navy)}
+.fact{transition:.25s}.fact:hover{transform:translateY(-4px);border-color:#bcd2ff;box-shadow:0 12px 24px rgba(20,33,61,.1)}
+.t-item{transition:.25s}.t-item:hover{transform:translateX(6px);border-color:#bcd2ff;box-shadow:0 12px 26px rgba(20,33,61,.1)}
+.step{transition:.3s}.step:hover{transform:translateY(-6px);border-color:#bcd2ff;box-shadow:0 18px 34px rgba(20,33,61,.13)}
+.step .num{transition:.3s}.step:hover .num{transform:scale(1.15) rotate(-6deg)}
+.why div{transition:.3s}.why div:hover{transform:translateY(-5px);border-color:#a7f3d0;box-shadow:0 16px 30px rgba(20,33,61,.12)}
+.faq details{transition:.25s}.faq details:hover{border-color:#bcd2ff;box-shadow:0 10px 22px rgba(20,33,61,.08)}
+.faq summary:hover{color:var(--blue)}
+.about-grid img{transition:.4s}.about-grid img:hover{transform:scale(1.02)}
+footer a{transition:.2s}footer a:hover{color:#5eead4}
+.drawer a:hover{background:rgba(255,255,255,.1)}
+@media(hover:none){.card:hover,.stat:hover,.step:hover,.why div:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -195,7 +220,7 @@ footer a{color:#dbe6fb;font-weight:600}
 
 <div class="wrap">
   <div class="stats">
-    <div class="stat"><b>4</b><span>Projects Built</span></div>
+    <div class="stat"><b>3</b><span>Projects Built</span></div>
     <div class="stat"><b>2</b><span>Live Websites</span></div>
     <div class="stat"><b>3</b><span>User Panels (Admin · Teacher · Student)</span></div>
     <div class="stat"><b>100%</b><span>Mobile Responsive</span></div>
@@ -264,16 +289,6 @@ footer a{color:#dbe6fb;font-weight:600}
           <p>Study platform for BS Computer Science students — semester-wise subjects with notes, video lectures, quizzes, assignments and study search in one responsive dashboard.</p>
           <div class="tags"><span class="tag">JavaScript</span><span class="tag">Bootstrap</span><span class="tag">Education</span></div>
           <a class="btn blue" href="#contact">Ask Me About It</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card-top portfolio">💼</div>
-        <div class="card-body">
-          <span class="live">LIVE PROJECT</span>
-          <h3>Personal Portfolio</h3>
-          <p>This professional portfolio website — sticky menu, project cards, services, skills and education — fully responsive on mobile, tablet and desktop, hosted on GitHub Pages.</p>
-          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
-          <a class="btn blue" href="https://github.com/hamidullah2233" target="_blank" rel="noopener">My GitHub ↗</a>
         </div>
       </article>
     </div>
