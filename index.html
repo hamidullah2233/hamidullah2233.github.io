@@ -12,19 +12,19 @@
 <style>
 :root{--navy:#14213d;--navy2:#1d2f57;--blue:#2563eb;--purple:#6d5ce7;--accent:#00b894;--ink:#1f2937;--muted:#5b6b82;--line:#e3e8f2;--bg:#f6f8fc;--white:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:66px}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
 a{text-decoration:none;color:var(--blue)}
 img{max-width:100%;display:block}
 .wrap{max-width:1180px;margin:auto;padding:0 clamp(16px,4vw,32px)}
 /* ===== Top menu bar ===== */
 header{position:sticky;top:0;z-index:100;background:rgba(20,33,61,.97);box-shadow:0 4px 18px rgba(20,33,61,.25)}
-.navbar{display:flex;align-items:center;gap:18px;min-height:68px}
-.logo{display:flex;align-items:center;gap:11px;color:#fff;font-weight:800;font-size:1.08rem;white-space:nowrap}
-.logo-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;font-weight:900;color:#fff}
+.navbar{display:flex;align-items:center;gap:18px;min-height:54px}
+.logo{display:flex;align-items:center;gap:11px;color:#fff;font-weight:800;font-size:.98rem;white-space:nowrap}
+.logo-mark{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;font-weight:900;color:#fff}
 .logo small{display:block;font-size:.68rem;font-weight:600;color:#a9bce0;letter-spacing:.06em}
 nav.menu{margin-left:auto;display:flex;align-items:center;gap:4px}
-nav.menu a{color:#dbe6fb;font-weight:600;font-size:.95rem;padding:9px 13px;border-radius:999px;border:1px solid transparent;transition:.2s}
+nav.menu a{color:#dbe6fb;font-weight:600;font-size:.88rem;padding:6px 10px;border-radius:999px;border:1px solid transparent;transition:.2s}
 nav.menu a:hover,nav.menu a:active{color:#fff;border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.08)}
 nav.menu a.cta{background:var(--accent);color:#fff;margin-left:8px}
 nav.menu a.cta:hover{background:#009e7e}
@@ -34,8 +34,8 @@ nav.menu a.cta:hover{background:#009e7e}
 .drawer a:active{background:rgba(255,255,255,.1)}
 body.nav-open .drawer{display:block}
 /* ===== Hero ===== */
-.hero{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 55%,#31498a 100%);color:#fff;padding:clamp(42px,7vw,76px) 0 clamp(46px,7vw,80px)}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,5vw,56px);align-items:center}
+.hero{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 55%,#31498a 100%);color:#fff;padding:clamp(30px,5vw,52px) 0 clamp(40px,6vw,64px)}
+.hero-grid{display:grid;grid-template-columns:.55fr 1.45fr;gap:clamp(24px,5vw,56px);align-items:center}
 .badge{display:inline-block;background:rgba(0,184,148,.18);color:#5eead4;border:1px solid rgba(94,234,212,.4);padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:800;letter-spacing:.05em}
 .hero h1{font-size:clamp(2.1rem,5.2vw,3.5rem);line-height:1.12;margin:16px 0 8px}
 .hero h1 span{color:#7dd3fc}
@@ -49,7 +49,7 @@ body.nav-open .drawer{display:block}
 .btn.outline:hover{background:rgba(255,255,255,.12)}
 .btn.blue{background:var(--blue);color:#fff}
 .btn.blue:hover{background:#1d4fd0}
-.photo-card{background:#fff;border-radius:20px;padding:14px;box-shadow:0 24px 50px rgba(0,0,0,.35);max-width:330px;margin:auto;width:100%}
+.photo-card{background:#fff;border-radius:18px;padding:10px;box-shadow:0 18px 38px rgba(0,0,0,.32);max-width:230px;margin:0;width:100%}
 .photo-card img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
 .photo-card figcaption{text-align:center;color:var(--ink);font-weight:800;padding:12px 4px 4px}
 .photo-card figcaption small{display:block;color:var(--muted);font-weight:600}
@@ -116,7 +116,7 @@ footer a{color:#dbe6fb;font-weight:600}
   .hero-grid{grid-template-columns:1fr;text-align:center}
   .hero p{margin-inline:auto}
   .btns{justify-content:center}
-  .photo-card{order:-1;max-width:250px}
+  .photo-card{order:-1;max-width:160px;margin:auto}
   .stats{grid-template-columns:repeat(2,1fr)}
   .about-grid{grid-template-columns:1fr}
   .about-grid img{max-width:340px;margin:auto}
@@ -200,6 +200,10 @@ footer a{transition:.2s}footer a:hover{color:#5eead4}
 
 <section class="hero" id="home">
   <div class="wrap hero-grid">
+    <figure class="photo-card">
+      <img src="hamid2.jpg" alt="Hamid Ullah Khan">
+      <figcaption>Hamid Ullah Khan<small>Bannu, Pakistan</small></figcaption>
+    </figure>
     <div>
       <span class="badge">● AVAILABLE FOR FREELANCE PROJECTS</span>
       <h1>Hi, I’m <span>Hamid Ullah Khan</span></h1>
@@ -211,10 +215,6 @@ footer a{transition:.2s}footer a:hover{color:#5eead4}
         <a class="btn outline" href="Hamid_CV.pdf" download>⬇ Download CV</a>
       </div>
     </div>
-    <figure class="photo-card">
-      <img src="hamid2.jpg" alt="Hamid Ullah Khan">
-      <figcaption>Hamid Ullah Khan<small>Bannu, Pakistan</small></figcaption>
-    </figure>
   </div>
 </section>
 
