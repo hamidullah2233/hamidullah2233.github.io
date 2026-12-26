@@ -3,193 +3,322 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamid Ullah Khan — Portfolio</title>
-<meta name="description" content="Portfolio of Hamid Ullah Khan — Web Developer building school management systems, educational websites and content platforms with HTML, CSS, JavaScript, PHP and MySQL.">
+<title>Hamid Ullah Khan — Web Developer Portfolio</title>
+<meta name="description" content="Hamid Ullah Khan, web developer from Bannu, Pakistan. Creator of EduManage SMS school management system, Turkish Drama World and Hamid Study Portal. PHP, MySQL, JavaScript.">
+<meta property="og:title" content="Hamid Ullah Khan — Web Developer">
+<meta property="og:description" content="Live projects: EduManage SMS, Turkish Drama World, Study Portal. PHP · MySQL · JavaScript">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hamidullah2233.github.io/">
 <style>
+:root{--navy:#14213d;--navy2:#1d2f57;--blue:#2563eb;--purple:#6d5ce7;--accent:#00b894;--ink:#1f2937;--muted:#5b6b82;--line:#e3e8f2;--bg:#f6f8fc;--white:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#0f1724;color:#e6eef8;line-height:1.6;overflow-x:hidden}
-a{color:#00ffc6;text-decoration:none}
-img{max-width:100%;height:auto;display:block}
-.sidebar{position:fixed;left:0;top:0;width:240px;height:100dvh;background:rgba(5,10,20,.96);padding:28px 20px;z-index:50;border-right:1px solid rgba(255,255,255,.08);transition:transform .3s ease}
-.brand{font-size:1.25rem;font-weight:800;color:#00ffc6;margin-bottom:6px}
-.brand-sub{color:#9fb3c8;font-size:.85rem;margin-bottom:28px}
-.nav a{display:flex;gap:12px;align-items:center;padding:12px;border-radius:10px;color:#cbd5e1;font-weight:600}
-.nav a:hover,.nav a:active{background:rgba(0,255,198,.1);color:#00ffc6}
-.topbar{display:none;position:sticky;top:0;z-index:60;background:rgba(5,10,20,.96);padding:12px 16px;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.08)}
-.topbar .brand{margin:0}
-.menu-btn{background:#00ffc6;color:#06251d;border:0;border-radius:10px;padding:10px 14px;font-size:1.05rem;font-weight:800;cursor:pointer;min-width:48px;min-height:44px}
-.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:40}
-main{margin-left:240px;padding:42px clamp(18px,4vw,56px);max-width:1240px}
-.hero{display:grid;grid-template-columns:1.35fr .65fr;gap:28px;align-items:center;background:linear-gradient(135deg,rgba(0,255,198,.1),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:clamp(22px,4vw,42px)}
-.eyebrow{color:#00ffc6;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
-h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;margin:10px 0}
-h1 span{color:#00ffc6}
-.role{font-size:clamp(1.05rem,2.5vw,1.4rem);font-weight:700;color:#fff;min-height:1.6em}
-.muted{color:#aebfd2}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:999px;font-weight:800;border:1px solid #00ffc6;min-height:46px}
-.btn.primary{background:#00ffc6;color:#06251d}
-.btn.ghost{color:#00ffc6}
-.hero img{width:min(280px,100%);aspect-ratio:1;object-fit:cover;border-radius:20px;margin:auto;border:3px solid rgba(0,255,198,.35)}
-section{padding:52px 0 8px}
-h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:8px}
-.accent{width:76px;height:4px;border-radius:99px;background:#00ffc6;margin:12px 0 24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
-.card{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:22px}
-.card h3{font-size:1.2rem;margin-bottom:8px}
-.card p{color:#aebfd2}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.tag{font-size:.8rem;font-weight:700;background:rgba(0,255,198,.1);color:#8ffce0;padding:5px 10px;border-radius:999px}
-.card .btn{margin-top:18px;padding:10px 16px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:10px 15px;border-radius:999px;font-weight:700}
-details{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 18px;margin-bottom:12px}
-summary{cursor:pointer;font-weight:800;font-size:1.05rem}
-details img{max-width:340px;width:100%;border-radius:10px;margin-top:14px}
-.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-footer{margin-top:56px;padding:24px 0 8px;border-top:1px solid rgba(255,255,255,.08);color:#8fa3ba;font-size:.92rem}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
+a{text-decoration:none;color:var(--blue)}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:auto;padding:0 clamp(16px,4vw,32px)}
+/* ===== Top menu bar ===== */
+header{position:sticky;top:0;z-index:100;background:rgba(20,33,61,.97);box-shadow:0 4px 18px rgba(20,33,61,.25)}
+.navbar{display:flex;align-items:center;gap:18px;min-height:68px}
+.logo{display:flex;align-items:center;gap:11px;color:#fff;font-weight:800;font-size:1.08rem;white-space:nowrap}
+.logo-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;font-weight:900;color:#fff}
+.logo small{display:block;font-size:.68rem;font-weight:600;color:#a9bce0;letter-spacing:.06em}
+nav.menu{margin-left:auto;display:flex;align-items:center;gap:4px}
+nav.menu a{color:#dbe6fb;font-weight:600;font-size:.95rem;padding:9px 13px;border-radius:999px;border:1px solid transparent;transition:.2s}
+nav.menu a:hover,nav.menu a:active{color:#fff;border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.08)}
+nav.menu a.cta{background:var(--accent);color:#fff;margin-left:8px}
+nav.menu a.cta:hover{background:#009e7e}
+.menu-btn{display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:10px;min-width:48px;min-height:44px;font-size:1.25rem;cursor:pointer}
+.drawer{display:none;background:var(--navy2);padding:10px 16px 18px}
+.drawer a{display:block;color:#e6eefc;font-weight:600;padding:13px 12px;border-bottom:1px solid rgba(255,255,255,.09);border-radius:8px}
+.drawer a:active{background:rgba(255,255,255,.1)}
+body.nav-open .drawer{display:block}
+/* ===== Hero ===== */
+.hero{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 55%,#31498a 100%);color:#fff;padding:clamp(42px,7vw,76px) 0 clamp(46px,7vw,80px)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,5vw,56px);align-items:center}
+.badge{display:inline-block;background:rgba(0,184,148,.18);color:#5eead4;border:1px solid rgba(94,234,212,.4);padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:800;letter-spacing:.05em}
+.hero h1{font-size:clamp(2.1rem,5.2vw,3.5rem);line-height:1.12;margin:16px 0 8px}
+.hero h1 span{color:#7dd3fc}
+.role{font-size:clamp(1.05rem,2.6vw,1.35rem);font-weight:700;color:#cfe0ff;min-height:1.5em}
+.hero p{color:#b9c9e8;max-width:560px;margin-top:10px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:800;min-height:48px;transition:.2s}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:#009e7e;transform:translateY(-2px)}
+.btn.outline{border:1.5px solid rgba(255,255,255,.65);color:#fff}
+.btn.outline:hover{background:rgba(255,255,255,.12)}
+.btn.blue{background:var(--blue);color:#fff}
+.btn.blue:hover{background:#1d4fd0}
+.photo-card{background:#fff;border-radius:20px;padding:14px;box-shadow:0 24px 50px rgba(0,0,0,.35);max-width:330px;margin:auto;width:100%}
+.photo-card img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
+.photo-card figcaption{text-align:center;color:var(--ink);font-weight:800;padding:12px 4px 4px}
+.photo-card figcaption small{display:block;color:var(--muted);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative;z-index:2}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 14px;text-align:center;box-shadow:0 12px 28px rgba(20,33,61,.09)}
+.stat b{display:block;font-size:1.7rem;color:var(--navy)}
+.stat span{color:var(--muted);font-size:.86rem;font-weight:600}
+/* ===== Sections ===== */
+section.block{padding:clamp(46px,7vw,72px) 0 6px}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 34px}
+.sec-head .eyebrow{color:var(--blue);font-weight:800;letter-spacing:.12em;font-size:.78rem;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.3rem);color:var(--navy);margin:6px 0}
+.sec-head p{color:var(--muted)}
+.bar{width:72px;height:4px;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--accent));margin:14px auto 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,262px),1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(20,33,61,.06);transition:.25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(20,33,61,.13)}
+.card-top{height:128px;display:grid;place-items:center;font-size:3rem;color:#fff}
+.card-top.school{background:linear-gradient(120deg,#1d4fd0,#6d5ce7)}
+.card-top.drama{background:linear-gradient(120deg,#7c2d12,#b45309)}
+.card-top.study{background:linear-gradient(120deg,#065f46,#00b894)}
+.card-top.portfolio{background:linear-gradient(120deg,#14213d,#2563eb)}
+.card-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.card-body h3{color:var(--navy);font-size:1.16rem;margin-bottom:8px}
+.card-body p{color:var(--muted);font-size:.95rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}
+.tag{background:#eef3ff;color:var(--blue);font-size:.76rem;font-weight:800;padding:5px 11px;border-radius:999px}
+.live{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:800;color:#047857;margin-bottom:12px}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#10b981}
+.service{padding:26px 22px;text-align:left}
+.service .icon{width:54px;height:54px;border-radius:15px;background:#eef3ff;display:grid;place-items:center;font-size:1.55rem;margin-bottom:14px}
+.service h3{color:var(--navy);margin-bottom:7px}
+.service p{color:var(--muted);font-size:.95rem}
+.skill-card{padding:24px 22px}
+.skill-card h3{color:var(--navy);margin-bottom:14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--bg);border:1px solid var(--line);padding:8px 13px;border-radius:999px;font-weight:700;font-size:.88rem}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(22px,4vw,44px);align-items:start}
+.about-grid img{border-radius:18px;box-shadow:0 16px 36px rgba(20,33,61,.15);width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.about-grid p{color:var(--muted);margin-bottom:14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px 16px}
+.fact b{display:block;color:var(--navy);font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
+.fact span{color:var(--muted);font-size:.94rem}
+.timeline{max-width:780px;margin:auto}
+.t-item{display:grid;grid-template-columns:150px 1fr;gap:20px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:16px}
+.t-year{font-weight:900;color:var(--blue)}
+.t-item h3{color:var(--navy);font-size:1.05rem}
+.t-item p{color:var(--muted);font-size:.94rem}
+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--blue)}
+details img{max-width:320px;border-radius:10px;margin-top:12px;border:1px solid var(--line)}
+.contact-box{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;border-radius:22px;padding:clamp(28px,5vw,48px);text-align:center}
+.contact-box h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:10px}
+.contact-box p{color:#b9c9e8;max-width:540px;margin:auto}
+.contact-box .btns{justify-content:center}
+footer{background:var(--navy);color:#a9bce0;margin-top:64px;padding:34px 0;text-align:center;font-size:.92rem}
+footer .flinks{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 20px;margin-bottom:14px}
+footer a{color:#dbe6fb;font-weight:600}
+/* ===== Mobile ===== */
 @media(max-width:900px){
-  .topbar{display:flex}
-  .sidebar{transform:translateX(-105%);width:min(280px,84vw);box-shadow:0 18px 50px rgba(0,0,0,.5)}
-  body.nav-open .sidebar{transform:translateX(0)}
-  body.nav-open .overlay{display:block}
-  main{margin-left:0;padding:20px 16px 36px}
-  .hero{grid-template-columns:1fr;text-align:left}
-  .hero img{width:min(220px,72vw);order:-1}
-  section{padding-top:38px}
+  nav.menu{display:none}
+  .menu-btn{display:block}
+  .hero-grid{grid-template-columns:1fr;text-align:center}
+  .hero p{margin-inline:auto}
+  .btns{justify-content:center}
+  .photo-card{order:-1;max-width:250px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .about-grid img{max-width:340px;margin:auto}
 }
-@media(max-width:430px){
-  .btns .btn,.contact-links .btn{flex:1 1 100%}
-  .card{padding:18px}
-  .chip{padding:8px 12px;font-size:.92rem}
+@media(max-width:480px){
+  .logo{font-size:.98rem}
+  .btns .btn{flex:1 1 100%}
+  .facts{grid-template-columns:1fr}
+  .t-item{grid-template-columns:1fr;gap:6px}
+  .stats{gap:10px}
+  .stat b{font-size:1.35rem}
 }
 </style>
 </head>
 <body>
-<header class="topbar">
-  <div class="brand">Hamid Ullah</div>
-  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
-</header>
-<div class="overlay" id="overlay"></div>
 
-<aside class="sidebar" id="sidebar">
-  <div class="brand">Hamid Ullah Khan</div>
-  <div class="brand-sub">Web Developer</div>
-  <nav class="nav">
+<header>
+  <div class="wrap navbar">
+    <a class="logo" href="#home"><span class="logo-mark">HK</span><span>Hamid Ullah Khan<small>WEB DEVELOPER</small></span></a>
+    <nav class="menu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a class="cta" href="#contact">Contact Me</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+  <nav class="drawer" id="drawer">
     <a href="#home">🏠 Home</a>
     <a href="#about">👤 About</a>
-    <a href="#skills">🛠 Skills</a>
+    <a href="#services">🛠 Services</a>
     <a href="#projects">💼 Projects</a>
+    <a href="#skills">⚡ Skills</a>
     <a href="#education">🎓 Education</a>
-    <a href="#contact">✉️ Contact</a>
+    <a href="#contact">✉️ Contact Me</a>
   </nav>
-</aside>
+</header>
 
-<main>
-  <section class="hero" id="home" style="padding-top:clamp(22px,4vw,42px)">
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow">Welcome to my portfolio</div>
+      <span class="badge">● AVAILABLE FOR WEB PROJECTS</span>
       <h1>Hi, I’m <span>Hamid Ullah Khan</span></h1>
       <div class="role" id="role">Web Developer</div>
-      <p class="muted">I build clean, responsive and practical web systems — from school management software used by real teachers to educational and content websites.</p>
+      <p>I build practical, professional web systems — including a live school management system used by real teachers, educational platforms and content websites.</p>
       <div class="btns">
-        <a class="btn primary" href="#projects">View My Projects</a>
-        <a class="btn ghost" href="Hamid_CV.pdf" download>Download CV</a>
+        <a class="btn primary" href="#projects">View My Projects →</a>
+        <a class="btn outline" href="Hamid_CV.pdf" download>⬇ Download CV</a>
       </div>
     </div>
-    <img src="hamid2.jpg" alt="Hamid Ullah Khan">
-  </section>
+    <figure class="photo-card">
+      <img src="hamid2.jpg" alt="Hamid Ullah Khan">
+      <figcaption>Hamid Ullah Khan<small>Bannu, Pakistan</small></figcaption>
+    </figure>
+  </div>
+</section>
 
-  <section id="about">
-    <h2>About Me</h2><div class="accent"></div>
-    <p class="muted">I am a BS Computer Science developer from Bannu, Pakistan, with a strong interest in web development, educational technology, AI tools, automation and digital content. I enjoy solving real problems and improving my skills through live projects.</p>
-  </section>
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>4</b><span>Projects Built</span></div>
+    <div class="stat"><b>2</b><span>Live Websites</span></div>
+    <div class="stat"><b>3</b><span>User Panels (Admin · Teacher · Student)</span></div>
+    <div class="stat"><b>100%</b><span>Mobile Responsive</span></div>
+  </div>
+</div>
 
-  <section id="skills">
-    <h2>Skills</h2><div class="accent"></div>
-    <div class="chips">
-      <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
-      <span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Bootstrap</span>
-      <span class="chip">Responsive Design</span><span class="chip">Git &amp; GitHub</span>
-      <span class="chip">Python Basics</span><span class="chip">Canva Designing</span>
-      <span class="chip">Video Editing</span><span class="chip">AI Tools &amp; Automation</span>
+<section class="block" id="about">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">About Me</div><h2>Developer who builds real systems</h2><div class="bar"></div></div>
+    <div class="about-grid">
+      <img src="hamid2.jpg" alt="Hamid Ullah Khan" loading="lazy">
+      <div>
+        <p>I am a BS Computer Science developer from Bannu, Pakistan, specializing in web development, educational technology, AI tools and automation.</p>
+        <p>My final year project, <strong>EduManage SMS</strong>, is live and used by a real school — teachers log in with their own accounts to manage attendance and marks for their assigned classes. I focus on clean design, mobile responsiveness and systems that non-technical users can run easily.</p>
+        <div class="facts">
+          <div class="fact"><b>Location</b><span>Bannu, Khyber Pakhtunkhwa, Pakistan</span></div>
+          <div class="fact"><b>Education</b><span>BS Computer Science, UST Bannu</span></div>
+          <div class="fact"><b>Email</b><span>hamid255990@gmail.com</span></div>
+          <div class="fact"><b>Focus</b><span>Web Systems · EdTech · Automation</span></div>
+        </div>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="projects">
-    <h2>My Projects</h2><div class="accent"></div>
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Services</div><h2>What I can build for you</h2><div class="bar"></div></div>
+    <div class="grid">
+      <div class="card service"><div class="icon">🏫</div><h3>School Management Systems</h3><p>Complete admin, teacher and student panels — attendance, marks, fees, notices and result search.</p></div>
+      <div class="card service"><div class="icon">🌐</div><h3>Business &amp; Content Websites</h3><p>Professional, fast and mobile-responsive websites with clean menus, cards and search-engine setup.</p></div>
+      <div class="card service"><div class="icon">🎓</div><h3>Educational Platforms</h3><p>Study portals with semester-wise subjects, notes, video lectures, quizzes and assignments.</p></div>
+      <div class="card service"><div class="icon">🎬</div><h3>Video Editing &amp; Design</h3><p>Social-media video editing, thumbnails and Canva designs for YouTube, Facebook and TikTok.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="projects">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Portfolio</div><h2>My Projects</h2><p>Real projects — two of them live and in use today.</p><div class="bar"></div></div>
     <div class="grid">
       <article class="card">
-        <h3>EduManage SMS — School Management System</h3>
-        <p>A complete PHP &amp; MySQL school management system live for Government High School Khujari Baber, Bannu. Admin, teacher and student panels with attendance, marks, fees, notices, monthly registers and public result search. Each teacher has a separate login scoped to their assigned class and subject.</p>
-        <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Live Project</span><span class="tag">Final Year Project</span></div>
-        <a class="btn primary" href="http://hamidsms.atwebpages.com/" target="_blank" rel="noopener">Visit Live Website</a>
+        <div class="card-top school">🏫</div>
+        <div class="card-body">
+          <span class="live">LIVE PROJECT</span>
+          <h3>EduManage SMS</h3>
+          <p>School management system for Govt High School Khujari Baber, Bannu. Admin, teacher and student panels with attendance, marks, fees, notices, monthly registers and public result search. Each teacher has a private login for their own class and subject.</p>
+          <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Final Year Project</span></div>
+          <a class="btn blue" href="http://hamidsms.atwebpages.com/" target="_blank" rel="noopener">Visit Live Website ↗</a>
+        </div>
       </article>
-
       <article class="card">
-        <h3>Turkish Drama World</h3>
-        <p>An Urdu content website for Turkish drama episode stories, with professional episode cards, Urdu Nastaliq articles, sitemap and search-engine setup for readers in Pakistan.</p>
-        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Urdu Content</span><span class="tag">SEO</span></div>
-        <a class="btn primary" href="https://turkishdramaworld.rf.gd/" target="_blank" rel="noopener">Visit Live Website</a>
+        <div class="card-top drama">⚔️</div>
+        <div class="card-body">
+          <span class="live">LIVE PROJECT</span>
+          <h3>Turkish Drama World</h3>
+          <p>Urdu content website publishing Turkish drama episode stories with professional episode cards, Urdu Nastaliq articles, sitemap and Google search setup for readers across Pakistan.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Urdu Content</span><span class="tag">SEO</span></div>
+          <a class="btn blue" href="https://turkishdramaworld.rf.gd/" target="_blank" rel="noopener">Visit Live Website ↗</a>
+        </div>
       </article>
-
       <article class="card">
-        <h3>Study Portal Website</h3>
-        <p>A study website for BS Computer Science students containing semester-wise notes, video lectures, assignments and helpful learning resources.</p>
-        <div class="tags"><span class="tag">HTML</span><span class="tag">Bootstrap</span><span class="tag">Education</span></div>
+        <div class="card-top study">📚</div>
+        <div class="card-body">
+          <h3>Hamid Study Portal</h3>
+          <p>Study platform for BS Computer Science students — semester-wise subjects with notes, video lectures, quizzes, assignments and study search in one responsive dashboard.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Bootstrap</span><span class="tag">Education</span></div>
+          <a class="btn blue" href="#contact">Ask Me About It</a>
+        </div>
       </article>
-
       <article class="card">
-        <h3>Personal Portfolio Website</h3>
-        <p>This responsive portfolio website, hosted on GitHub Pages, presenting my skills, education, live projects and contact details on mobile, tablet and desktop.</p>
-        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
-        <a class="btn ghost" href="https://github.com/hamidullah2233" target="_blank" rel="noopener">My GitHub</a>
+        <div class="card-top portfolio">💼</div>
+        <div class="card-body">
+          <span class="live">LIVE PROJECT</span>
+          <h3>Personal Portfolio</h3>
+          <p>This professional portfolio website — sticky menu, project cards, services, skills and education — fully responsive on mobile, tablet and desktop, hosted on GitHub Pages.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+          <a class="btn blue" href="https://github.com/hamidullah2233" target="_blank" rel="noopener">My GitHub ↗</a>
+        </div>
       </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="education">
-    <h2>Education</h2><div class="accent"></div>
-    <details>
-      <summary>BS Computer Science — University of Science and Technology Bannu</summary>
-      <p class="muted" style="margin-top:10px"><b>Batch:</b> 2023–2027</p>
-    </details>
-    <details>
-      <summary>FSc / D.Com — GCMS No. 2 Bannu</summary>
-      <p class="muted" style="margin-top:10px"><b>Year:</b> 2021–2023<br><b>Marks:</b> 928 / 1200 (77.33%)</p>
-      <img src="D.com.jpg" alt="FSc DMC" loading="lazy">
-    </details>
-    <details>
-      <summary>Matric — Govt High School Khujari Baber, Bannu</summary>
-      <p class="muted" style="margin-top:10px"><b>Year:</b> 2021<br><b>Marks:</b> 884 / 1100 (80.36%)</p>
-      <img src="matric.jpg" alt="Matric DMC" loading="lazy">
-    </details>
-  </section>
-
-  <section id="contact">
-    <h2>Contact Me</h2><div class="accent"></div>
-    <p class="muted">Email: <a href="mailto:hamid255990@gmail.com">hamid255990@gmail.com</a></p>
-    <div class="contact-links">
-      <a class="btn primary" href="mailto:hamid255990@gmail.com">Send Email</a>
-      <a class="btn ghost" href="https://github.com/hamidullah2233" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn ghost" href="https://www.facebook.com/share/1Gm4TNfe2y/" target="_blank" rel="noopener">Facebook</a>
-      <a class="btn ghost" href="https://wa.me/923326474074" target="_blank" rel="noopener">WhatsApp</a>
+<section class="block" id="skills">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Skills</div><h2>Tools I work with</h2><div class="bar"></div></div>
+    <div class="grid">
+      <div class="card skill-card"><h3>💻 Web Development</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Bootstrap</span><span class="chip">Responsive Design</span></div></div>
+      <div class="card skill-card"><h3>🗄 Backend &amp; Database</h3><div class="chips"><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Login Systems</span><span class="chip">Admin Panels</span></div></div>
+      <div class="card skill-card"><h3>🛠 Tools &amp; More</h3><div class="chips"><span class="chip">Git &amp; GitHub</span><span class="chip">Python Basics</span><span class="chip">AI Tools</span><span class="chip">Automation</span><span class="chip">SEO Basics</span></div></div>
+      <div class="card skill-card"><h3>🎨 Design &amp; Media</h3><div class="chips"><span class="chip">Canva Designing</span><span class="chip">Video Editing</span><span class="chip">Thumbnails</span><span class="chip">Social Media</span></div></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <footer>© <span id="year"></span> Hamid Ullah Khan. Built with HTML, CSS and JavaScript.</footer>
-</main>
+<section class="block" id="education">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Education</div><h2>My academic journey</h2><div class="bar"></div></div>
+    <div class="timeline">
+      <div class="t-item"><div class="t-year">2023 – 2027</div><div><h3>BS Computer Science</h3><p>University of Science and Technology Bannu</p></div></div>
+      <div class="t-item"><div class="t-year">2021 – 2023</div><div><h3>FSc / D.Com — GCMS No. 2 Bannu</h3><p>Marks: 928 / 1200 (77.33%)</p><details><summary>View DMC</summary><img src="D.com.jpg" alt="FSc DMC" loading="lazy"></details></div></div>
+      <div class="t-item"><div class="t-year">2021</div><div><h3>Matric — Govt High School Khujari Baber, Bannu</h3><p>Marks: 884 / 1100 (80.36%)</p><details><summary>View DMC</summary><img src="matric.jpg" alt="Matric DMC" loading="lazy"></details></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="wrap">
+    <div class="contact-box">
+      <h2>Let’s build something together</h2>
+      <p>Need a school system, a professional website or a study platform? Send me a message — I reply personally.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:hamid255990@gmail.com">✉️ hamid255990@gmail.com</a>
+        <a class="btn outline" href="https://wa.me/923326474074" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn outline" href="https://github.com/hamidullah2233" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn outline" href="https://www.facebook.com/share/1Gm4TNfe2y/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+    © <span id="year"></span> Hamid Ullah Khan · Web Developer · Bannu, Pakistan
+  </div>
+</footer>
 
 <script>
-const roles=['Web Developer','PHP & MySQL Developer','Video Editor','Canva Designer'];
+const roles=['Web Developer','PHP & MySQL Developer','School System Builder','Video Editor & Designer'];
 let ri=0;const roleEl=document.getElementById('role');
-setInterval(()=>{ri=(ri+1)%roles.length;roleEl.textContent=roles[ri];},2200);
+setInterval(()=>{ri=(ri+1)%roles.length;roleEl.textContent=roles[ri];},2400);
 const menuBtn=document.getElementById('menuBtn');
-function setNav(open){document.body.classList.toggle('nav-open',open);menuBtn.setAttribute('aria-expanded',open);}
+function setNav(open){document.body.classList.toggle('nav-open',open);menuBtn.textContent=open?'✕':'☰';menuBtn.setAttribute('aria-expanded',open);}
 menuBtn.addEventListener('click',()=>setNav(!document.body.classList.contains('nav-open')));
-document.getElementById('overlay').addEventListener('click',()=>setNav(false));
-document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>setNav(false)));
+document.querySelectorAll('#drawer a').forEach(a=>a.addEventListener('click',()=>setNav(false)));
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body>
