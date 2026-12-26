@@ -1,328 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hamid Portfolio</title>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <style>
-        body {
-            background-color: rgb(210, 196, 238);
-             body {
-            margin-left: 269px;
-            background: linear-gradient(to bottom right, #1e1e2f, #2d2d44);
-            
-            background-size: cover;
-            background-attachment: fixed;
-            background-blend-mode: overlay;
-            color: white;
-            font-family: 'Poppins', sans-serif;
-            animation: fadeIn 1.2s ease-in-out;
-        }
-        }
-          @keyframes fadeIn {
-            from {
-                opacity: 4;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Sidebar */
-        .sidebar {
-            width: 140px;
-            height: 50vh;
-            background: rgba(0, 0, 0, 0.85);
-            position: fixed;
-            top: 0;
-            left: 0;
-            padding-top: 40px;
-            backdrop-filter: blur(8px);
-            animation: slideLeft 1s ease;
-        }
-
-        @keyframes slideLeft {
-            from {
-                transform: translateX(-100%);
-            }
-            to {
-                transform: translateX(0);
-            }
-        }
-
-        .sidebar h2 {
-            text-align: center;
-            color: #00ffea;
-            margin-bottom: 25px;
-            font-weight: bold;
-        }
-
-        .sidebar a {
-            display: block;
-            padding: 14px 25px;
-            color: white;
-            font-size: 18px;
-            text-decoration: none;
-            transition: 0.3s;
-        }
-
-        .sidebar a:hover {
-            background-color: #00ffea;
-            color: black;
-            transform: translateX(10px);
-        }
-
-        /* Sections Animation */
-        .section-animate {
-            animation: fadeUp 1.4s ease;
-        }
-
-        
-
-      
-        
-        .leftsection h1,
-        .leftsection h3 {
-            color: black;
-        }
-          nav ul li a:hover {
-            font-size: 1.2rem;
-            color: rgb(218, 82, 139);
-        }
-        .firstsection {
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            margin: 60px 0;
-            flex-wrap: wrap;
-            margin-left: 180px !important
-        }
-        
-        .leftsection {
-            color: black;
-            font-size: 2rem;
-        }
-        
-        .purple {
-            color: blue;
-        }
-        
-        .rightsection img {
-            width: 150px;
-            height: 150px;
-            border-radius: 10px;
-        }
-        
-        #element {
-            color: blue;
-            font-weight: bold;
-        }
-        
-        
-        
-        .purple {
-            color: blue;
-        }
-        
-        .about-heading {
-            color: black;
-            margin-bottom: 20px;
-        }
-        #about {
-    margin-left: 180px !important
-        }
-
-        .about-text {
-            color: black;
-        align-content: space-around;        }
-        
-        .edu-detail {
-            display: none;
-            background: #f2f2f2;
-            padding: 15px;
-            border-radius: 8px;
-            margin-top: 5px;
-        }
-        
-        .dmc-img {
-            width: 100%;
-            max-width: 250px;
-            margin-top: 10px;
-            border-radius: 8px;
-            border: 2px solid gray;
-        }
-        
-        .download-btn {
-            margin-top: 10px;
-        }
-          @keyframes glow {
-            from {
-                box-shadow: 0px 0px 8px #00ffea;
-            }
-            to {
-                box-shadow: 0px 0px 20px #00ffea;
-            }
-        }
-
-        
-        .slide-btn {
-            margin-top: 10px;
-        }
-        .page-title {
-    margin-left: 260px;
-    padding: 20px;
-    color: #0e1a19;
-    font-weight: bold;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hamid Ullah Khan — Portfolio</title>
+<meta name="description" content="Portfolio of Hamid Ullah Khan — Web Developer building school management systems, educational websites and content platforms with HTML, CSS, JavaScript, PHP and MySQL.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#0f1724;color:#e6eef8;line-height:1.6;overflow-x:hidden}
+a{color:#00ffc6;text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+.sidebar{position:fixed;left:0;top:0;width:240px;height:100dvh;background:rgba(5,10,20,.96);padding:28px 20px;z-index:50;border-right:1px solid rgba(255,255,255,.08);transition:transform .3s ease}
+.brand{font-size:1.25rem;font-weight:800;color:#00ffc6;margin-bottom:6px}
+.brand-sub{color:#9fb3c8;font-size:.85rem;margin-bottom:28px}
+.nav a{display:flex;gap:12px;align-items:center;padding:12px;border-radius:10px;color:#cbd5e1;font-weight:600}
+.nav a:hover,.nav a:active{background:rgba(0,255,198,.1);color:#00ffc6}
+.topbar{display:none;position:sticky;top:0;z-index:60;background:rgba(5,10,20,.96);padding:12px 16px;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.08)}
+.topbar .brand{margin:0}
+.menu-btn{background:#00ffc6;color:#06251d;border:0;border-radius:10px;padding:10px 14px;font-size:1.05rem;font-weight:800;cursor:pointer;min-width:48px;min-height:44px}
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:40}
+main{margin-left:240px;padding:42px clamp(18px,4vw,56px);max-width:1240px}
+.hero{display:grid;grid-template-columns:1.35fr .65fr;gap:28px;align-items:center;background:linear-gradient(135deg,rgba(0,255,198,.1),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:clamp(22px,4vw,42px)}
+.eyebrow{color:#00ffc6;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;margin:10px 0}
+h1 span{color:#00ffc6}
+.role{font-size:clamp(1.05rem,2.5vw,1.4rem);font-weight:700;color:#fff;min-height:1.6em}
+.muted{color:#aebfd2}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:999px;font-weight:800;border:1px solid #00ffc6;min-height:46px}
+.btn.primary{background:#00ffc6;color:#06251d}
+.btn.ghost{color:#00ffc6}
+.hero img{width:min(280px,100%);aspect-ratio:1;object-fit:cover;border-radius:20px;margin:auto;border:3px solid rgba(0,255,198,.35)}
+section{padding:52px 0 8px}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:8px}
+.accent{width:76px;height:4px;border-radius:99px;background:#00ffc6;margin:12px 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.card{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:22px}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{color:#aebfd2}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{font-size:.8rem;font-weight:700;background:rgba(0,255,198,.1);color:#8ffce0;padding:5px 10px;border-radius:999px}
+.card .btn{margin-top:18px;padding:10px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:10px 15px;border-radius:999px;font-weight:700}
+details{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:800;font-size:1.05rem}
+details img{max-width:340px;width:100%;border-radius:10px;margin-top:14px}
+.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+footer{margin-top:56px;padding:24px 0 8px;border-top:1px solid rgba(255,255,255,.08);color:#8fa3ba;font-size:.92rem}
+@media(max-width:900px){
+  .topbar{display:flex}
+  .sidebar{transform:translateX(-105%);width:min(280px,84vw);box-shadow:0 18px 50px rgba(0,0,0,.5)}
+  body.nav-open .sidebar{transform:translateX(0)}
+  body.nav-open .overlay{display:block}
+  main{margin-left:0;padding:20px 16px 36px}
+  .hero{grid-template-columns:1fr;text-align:left}
+  .hero img{width:min(220px,72vw);order:-1}
+  section{padding-top:38px}
 }
-
-    </style>
+@media(max-width:430px){
+  .btns .btn,.contact-links .btn{flex:1 1 100%}
+  .card{padding:18px}
+  .chip{padding:8px 12px;font-size:.92rem}
+}
+</style>
 </head>
-
 <body>
-    <h2 class="page-title">Hamid Portfolio</h2>
+<header class="topbar">
+  <div class="brand">Hamid Ullah</div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+</header>
+<div class="overlay" id="overlay"></div>
 
-     
-     <!-- Sidebar -->
-    <div class="sidebar">
-       
-        <a href="#">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+<aside class="sidebar" id="sidebar">
+  <div class="brand">Hamid Ullah Khan</div>
+  <div class="brand-sub">Web Developer</div>
+  <nav class="nav">
+    <a href="#home">🏠 Home</a>
+    <a href="#about">👤 About</a>
+    <a href="#skills">🛠 Skills</a>
+    <a href="#projects">💼 Projects</a>
+    <a href="#education">🎓 Education</a>
+    <a href="#contact">✉️ Contact</a>
+  </nav>
+</aside>
+
+<main>
+  <section class="hero" id="home" style="padding-top:clamp(22px,4vw,42px)">
+    <div>
+      <div class="eyebrow">Welcome to my portfolio</div>
+      <h1>Hi, I’m <span>Hamid Ullah Khan</span></h1>
+      <div class="role" id="role">Web Developer</div>
+      <p class="muted">I build clean, responsive and practical web systems — from school management software used by real teachers to educational and content websites.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">View My Projects</a>
+        <a class="btn ghost" href="Hamid_CV.pdf" download>Download CV</a>
+      </div>
     </div>
-     <!-- First Section -->
-        <section class="firstsection">
-            <div class="leftsection">
-                Hi, My name is <span class="purple">Hamid ullah</span>
-                <div>I am a passionate</div>
-                <div id="element"></div>
-            </div>
-            <div class="rightsection">
-                <img src="cv.png" alt="CV Image">
-            </div>
-        </section>
+    <img src="hamid2.jpg" alt="Hamid Ullah Khan">
+  </section>
 
-        <hr>
+  <section id="about">
+    <h2>About Me</h2><div class="accent"></div>
+    <p class="muted">I am a BS Computer Science developer from Bannu, Pakistan, with a strong interest in web development, educational technology, AI tools, automation and digital content. I enjoy solving real problems and improving my skills through live projects.</p>
+  </section>
 
-    <hr>
+  <section id="skills">
+    <h2>Skills</h2><div class="accent"></div>
+    <div class="chips">
+      <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+      <span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Bootstrap</span>
+      <span class="chip">Responsive Design</span><span class="chip">Git &amp; GitHub</span>
+      <span class="chip">Python Basics</span><span class="chip">Canva Designing</span>
+      <span class="chip">Video Editing</span><span class="chip">AI Tools &amp; Automation</span>
+    </div>
+  </section>
 
-    <!-- About Section -->
-    <section id="about" class="container my-5">
-        <h1 class="about-heading text-center">About Me</h1>
-        <div class="row">
-            <div class="col-md-4 text-center">
-                <img src="hamid2.jpg" alt="Hamid Photo" class="img-fluid rounded mb-3">
-                <p class="about-text">
-                    I am Hamid, a passionate learner who loves creating clean and responsive websites. I enjoy solving problems and improving my skills every day.
-                </p>
-                <a href="Hamid_CV.pdf" download class="btn btn-primary download-btn">Download CV</a>
-            </div>
-            <div class="col-md-8">
-                <!-- Tabs -->
-                <ul class="nav nav-tabs" id="myTab" role="tablist">
-                    <li class="nav-item" role="presentation">
-                        <button class="nav-link active" id="skills-tab" data-bs-toggle="tab" data-bs-target="#skills" type="button" role="tab">Skills</button>
-                    </li>
-                    <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="experience-tab" data-bs-toggle="tab" data-bs-target="#experience" type="button" role="tab">Experience</button>
-                    </li>
-                    <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="tab-pane fade" data-bs-toggle="tab" data-bs-target="#education" type="button" role="tab">Education</button>
-                    </li>
-                </ul>
-                <div class="tab-content p-3 border border-top-0">
-                    <div class="tab-pane fade show active" id="skills" role="tabpanel">
-                        <ul>
-                            <li>HTML, CSS, JavaScript</li>
-                            <li>Canva Designing</li>
-                            <li>Video Editing</li>
-                            <li>Bootstrap</li>
-                            <li>Python Basics</li>
-                        </ul>
-                    </div>
-                    <div class="tab-pane fade" id="experience" role="tabpanel">
-                        <p>FRESH.</p>
-                    </div>
-                    <div class="tab-pane fade" id="education" role="tabpanel">
-                        <div class="mb-2">
-                            <button class="btn btn-outline-primary w-100 mb-1" onclick="toggleEdu('matric')">Matric</button>
-                            <div id="matric" class="edu-detail">
-                                <p><b>School:</b> Govt High School Khujari Babar Bannu</p>
-                                <p><b>Year:</b> 2021</p>
-                                <p><b>Marks:</b> 884 / 1100(80.36%)</p>
-                                <img src="matric.jpg" alt="Matric DMC" class="dmc-img">
-                            </div>
-                        </div>
-                        <div class="mb-2">
-                            <button class="btn btn-outline-primary w-100 mb-1" onclick="toggleEdu('fsc')">FSc/D.COM</button>
-                            <div id="fsc" class="edu-detail">
-                                <p><b>College:</b> GCMS NO 2 Bannu</p>
-                                <p><b>Year:</b> 2021-2023</p>
-                                <p><b>Marks:</b> 928 / 1200(77.33%)</p>
-                                <img src="D.com.jpg" alt="FSc DMC" class="dmc-img">
-                            </div>
-                        </div>
-                        <div class="mb-2">
-                            <button class="btn btn-outline-primary w-100 mb-1" onclick="toggleEdu('bs')">BS Computer Science</button>
-                            <div id="bs" class="edu-detail">
-                                <p><b>University:</b> University of Science and Technology Bannu</p>
-                                <p><b>Batch:</b> 2023-2027</p>
-                                <p><b>Semester:</b> 5th</p>
-                                <img src="bs.png" alt="BS Record" class="dmc-img">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <section id="projects">
+    <h2>My Projects</h2><div class="accent"></div>
+    <div class="grid">
+      <article class="card">
+        <h3>EduManage SMS — School Management System</h3>
+        <p>A complete PHP &amp; MySQL school management system live for Government High School Khujari Baber, Bannu. Admin, teacher and student panels with attendance, marks, fees, notices, monthly registers and public result search. Each teacher has a separate login scoped to their assigned class and subject.</p>
+        <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Live Project</span><span class="tag">Final Year Project</span></div>
+        <a class="btn primary" href="http://hamidsms.atwebpages.com/" target="_blank" rel="noopener">Visit Live Website</a>
+      </article>
 
-    <!-- Projects -->
-    <section id="projects" class="container text-center my-5">
-        <h2>My Project</h2>
+      <article class="card">
+        <h3>Turkish Drama World</h3>
+        <p>An Urdu content website for Turkish drama episode stories, with professional episode cards, Urdu Nastaliq articles, sitemap and search-engine setup for readers in Pakistan.</p>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Urdu Content</span><span class="tag">SEO</span></div>
+        <a class="btn primary" href="https://turkishdramaworld.rf.gd/" target="_blank" rel="noopener">Visit Live Website</a>
+      </article>
+
+      <article class="card">
         <h3>Study Portal Website</h3>
-        <p>A complete study website containing semester-wise notes, video lectures, assignments and helpful resources.</p>
-        <a href="https://hamidullah2233.github.io/.github.io/" target="_blank" class="btn btn-success slide-btn">Visit Website</a>
-    </section>
+        <p>A study website for BS Computer Science students containing semester-wise notes, video lectures, assignments and helpful learning resources.</p>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">Bootstrap</span><span class="tag">Education</span></div>
+      </article>
 
-    <!-- Contact -->
-    <section id="contact" class="container text-center my-5">
-        <h2>Contact Me</h2>
-        <p>Email: hamid255991@yahoo.com</p>
-        <div class="my-2 fs-3">
-            <a href="https://www.facebook.com/share/1Gm4TNfe2y/" target="_blank" class="text-primary me-2"><i class="fab fa-facebook"></i></a>
-            <a href="https://instagram.com/" target="_blank" class="text-danger me-2"><i class="fab fa-instagram"></i></a>
-            <a href="https://www.linkedin.com/" target="_blank" class="text-primary me-2"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/" target="_blank" class="text-dark me-2"><i class="fab fa-github"></i></a>
-            <a href="https://wa.me/923326474074" target="_blank" class="text-success"><i class="fab fa-whatsapp"></i></a>
-        </div>
-    </section>
+      <article class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>This responsive portfolio website, hosted on GitHub Pages, presenting my skills, education, live projects and contact details on mobile, tablet and desktop.</p>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+        <a class="btn ghost" href="https://github.com/hamidullah2233" target="_blank" rel="noopener">My GitHub</a>
+      </article>
+    </div>
+  </section>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <section id="education">
+    <h2>Education</h2><div class="accent"></div>
+    <details>
+      <summary>BS Computer Science — University of Science and Technology Bannu</summary>
+      <p class="muted" style="margin-top:10px"><b>Batch:</b> 2023–2027</p>
+    </details>
+    <details>
+      <summary>FSc / D.Com — GCMS No. 2 Bannu</summary>
+      <p class="muted" style="margin-top:10px"><b>Year:</b> 2021–2023<br><b>Marks:</b> 928 / 1200 (77.33%)</p>
+      <img src="D.com.jpg" alt="FSc DMC" loading="lazy">
+    </details>
+    <details>
+      <summary>Matric — Govt High School Khujari Baber, Bannu</summary>
+      <p class="muted" style="margin-top:10px"><b>Year:</b> 2021<br><b>Marks:</b> 884 / 1100 (80.36%)</p>
+      <img src="matric.jpg" alt="Matric DMC" loading="lazy">
+    </details>
+  </section>
 
-    <script>
-        var typed = new Typed('#element', {
-            strings: ['Web Developer', 'Video Editor', 'Canva Designer'],
-            typeSpeed: 50,
-            backSpeed: 30,
-            loop: true,
-            showCursor: false
-        });
+  <section id="contact">
+    <h2>Contact Me</h2><div class="accent"></div>
+    <p class="muted">Email: <a href="mailto:hamid255990@gmail.com">hamid255990@gmail.com</a></p>
+    <div class="contact-links">
+      <a class="btn primary" href="mailto:hamid255990@gmail.com">Send Email</a>
+      <a class="btn ghost" href="https://github.com/hamidullah2233" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="https://www.facebook.com/share/1Gm4TNfe2y/" target="_blank" rel="noopener">Facebook</a>
+      <a class="btn ghost" href="https://wa.me/923326474074" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </section>
 
-        function toggleEdu(id) {
-            let section = document.getElementById(id);
-            section.style.display = (section.style.display === 'block') ? 'none' : 'block';
-        }
-    </script>
+  <footer>© <span id="year"></span> Hamid Ullah Khan. Built with HTML, CSS and JavaScript.</footer>
+</main>
+
+<script>
+const roles=['Web Developer','PHP & MySQL Developer','Video Editor','Canva Designer'];
+let ri=0;const roleEl=document.getElementById('role');
+setInterval(()=>{ri=(ri+1)%roles.length;roleEl.textContent=roles[ri];},2200);
+const menuBtn=document.getElementById('menuBtn');
+function setNav(open){document.body.classList.toggle('nav-open',open);menuBtn.setAttribute('aria-expanded',open);}
+menuBtn.addEventListener('click',()=>setNav(!document.body.classList.contains('nav-open')));
+document.getElementById('overlay').addEventListener('click',()=>setNav(false));
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>setNav(false)));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
 </body>
-
 </html>
