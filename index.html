@@ -36,7 +36,7 @@ body.nav-open .drawer{transform:translateX(0)}
 .scrim{display:none;position:fixed;inset:0;background:rgba(10,16,32,.45);z-index:98}body.nav-open .scrim{display:block}
 /* ===== Hero ===== */
 .hero{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 55%,#31498a 100%);color:#fff;padding:clamp(30px,5vw,52px) 0 clamp(40px,6vw,64px)}
-.hero-grid{display:grid;grid-template-columns:.55fr 1.45fr;gap:clamp(24px,5vw,56px);align-items:center}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:clamp(24px,5vw,56px);align-items:center}
 .badge{display:inline-block;background:rgba(0,184,148,.18);color:#5eead4;border:1px solid rgba(94,234,212,.4);padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:800;letter-spacing:.05em}
 .hero h1{font-size:clamp(2.1rem,5.2vw,3.5rem);line-height:1.12;margin:16px 0 8px}
 .hero h1 span{color:#7dd3fc}
@@ -178,6 +178,7 @@ footer a{transition:.2s}footer a:hover{color:#5eead4}
 .card-top img{max-height:110px;width:auto;max-width:85%;object-fit:contain}
 .page{display:none}.page.active{display:block}
 @media(max-width:640px){.hero-grid{grid-template-columns:1fr}.photo-card{max-width:210px;margin:auto}.btns{justify-content:center}.navbar{gap:8px}.logo small{display:block}}
+.about-photo{max-width:260px;margin:0 auto 20px;text-align:center}.about-photo img{width:100%;border-radius:18px}.about-photo figcaption{font-weight:800;color:var(--navy);margin-top:8px}.about-photo small{display:block;color:var(--muted);font-weight:600}.drawer{width:100px!important}.drawer a{font-size:.78rem;padding:10px 6px;text-align:center}
 </style>
 </head>
 <body>
@@ -212,10 +213,6 @@ footer a{transition:.2s}footer a:hover{color:#5eead4}
 
 <section class="hero" id="home">
   <div class="wrap hero-grid">
-    <figure class="photo-card">
-      <img src="hamid2.jpg" alt="Hamid Ullah Khan">
-      <figcaption>Hamid Ullah Khan<small>Bannu, Pakistan</small></figcaption>
-    </figure>
     <div>
       <h1>Hi, I’m <span>Hamid Ullah Khan</span></h1>
       <div class="role" id="role">Web Developer</div>
@@ -235,7 +232,7 @@ footer a{transition:.2s}footer a:hover{color:#5eead4}
 <section class="block page" id="about">
   <div class="wrap">
     <div class="sec-head"><div class="eyebrow">About Me</div><h2>Developer who builds real systems</h2><div class="bar"></div></div>
-    <div class="about-grid">
+    <div class="about-grid"><figure class="about-photo"><img src="hamid2.jpg" alt="Hamid Ullah Khan"><figcaption>Hamid Ullah Khan<small>Bannu, Pakistan</small></figcaption></figure>
       <div>
         <p>I am a BS Computer Science developer from Bannu, Pakistan, specializing in web development, educational technology and <strong>automation</strong> — I have deep knowledge of AI tools and automated workflows that save hours of manual work.</p>
         <p>My final year project, <strong>EduManage SMS</strong>, is live and used by a real school — teachers log in with their own accounts to manage attendance and marks for their assigned classes. I focus on clean design, mobile responsiveness and systems that non-technical users can run easily.</p>
